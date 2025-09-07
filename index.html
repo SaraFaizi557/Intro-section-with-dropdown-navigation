@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro section with dropdown navigation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ======= Header Section ======== -->
+    <section class="header__section">
+      <div class="nav__section1">
+        <div class="logo">
+          <img src="logo.svg" alt="image" class="logo__img" />
+        </div>
+
+        
+        <div class="menu">
+          <div class="dropdown">
+            <button class="dropdown__btn" id="dropdown-btn1">Features
+                <img class="dropdown-icon" src="icon-arrow-down.svg" 
+       data-open="icon-arrow-up.svg" 
+       data-close="icon-arrow-down.svg" />
+            </button>
+            <div class="dropdown__menu1">
+              <a href="#"><span class="ico"><img src="icon-todo.svg" alt="image" class="menu__icon"/></span>
+                Todo List</a>
+              <a href="#"><span class="ico"><img src="icon-calendar.svg" alt="image" class="menu__icon"/></span>
+                Calendar</a>
+              <a href="#"><span class="ico"
+                  ><img src="icon-reminders.svg" alt="image" class="menu__icon"/></span>
+                Reminders</a>
+              <a href="#"><span class="ico"><img src="icon-planning.svg" alt="image" class="menu__icon"/></span>
+                Planning</a>
+            </div>
+          </div>
+
+          <div class="dropdown">
+            <button class="dropdown__btn" id="dropdown-btn2">Company
+                <img class="dropdown-icon" src="icon-arrow-down.svg" 
+       data-open="icon-arrow-up.svg" 
+       data-close="icon-arrow-down.svg" />
+            </button>
+            <div class="dropdown__menu2">
+              <a href="#">History</a>
+              <a href="#">Our Team</a>
+              <a href="#">Blog</a>
+            </div>
+          </div>
+
+          <div class="menu__links">
+            <a class="menu__link" href="#">Careers</a>
+            <a class="menu__link" href="#">About</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav__section2">
+        <a class="login__link" href="#">login</a>
+
+        <button class="register__btn">Register</button>
+      </div>
+
+      <div class="icon__menu"><img src="icon-menu.svg" alt="image"></div>
+    </section>
+
+    <section class="home__section">
+      <div class="home__row">
+        <div class="home__col1">
+          <h1 class="heading">Make<br />remote wor</h1>
+          <p class="para">
+            Get your team in sync, no matter your location.<br> Streamline
+            processes, create team rituals, and<br>watch productivity soar.
+          </p>
+          <button class="learn__btn">Learn More</button>
+          <div class="icon__container">
+            <div><img src="client-databiz.svg" alt="image"></div>
+            <div><img src="client-audiophile.svg" alt="image"></div>
+            <div><img src="client-meet.svg" alt="image"></div>
+            <div><img src="client-maker.svg" alt="image"></div>
+          </div>
+        </div>
+        <div class="home__col2">
+          <picture class="hero-img">
+         <source srcset="image-hero-desktop.png" media="(min-width: 1008px)" class="desktop__img">
+         <img src="image-hero-mobile.png" alt="Responsive image">
+</picture>
+        </div>
+      </div>
+      
+
+    </section>
+
+    
+
+    <script src="script.js"></script>
+  </body>
+</html>
